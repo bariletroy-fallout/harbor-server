@@ -1,0 +1,4 @@
+# From project root
+git init   # if not already a git repo
+git add harbor-app harbor-server harbor-shared CLAUDE.md package.json
+git commit -m "Initial Harbor scaffold"
